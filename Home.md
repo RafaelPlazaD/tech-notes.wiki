@@ -10,13 +10,11 @@ Welcome to the tech-notes wiki!
 
 ### Docker
 - [Comandos básicos de Docker](docker/comandos-basicos.md)
-- [Crear y administrar contenedores](docker/contenedores.md)
-- [Crear imágenes personalizadas](docker/imagenes.md)
+
 
 ### PHP
-- [Instalar PHP en Ubuntu](php/instalar-ubuntu.md)
-- [Instalar PHP en CentOS](php/instalar-centos.md)
-- [Configurar un servidor web con PHP](php/servidor-web.md)
+- [Instalar PHP en Arch y distros basadas en Arch](php/instalar-ubuntu.md)
+
 
 ### Base de Datos
 - [Instalar y configurar MySQL](db/mysql.md)
