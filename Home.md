@@ -9,7 +9,7 @@ Welcome to the tech-notes wiki!
 - [Administración de paquetes](arch/package-management.md)
 
 ### Docker
-- [Comandos básicos de Docker](docker/comandos-basicos.md)
+- [Comandos básicos de Docker](docker/Docker-guide.md)
 
 
 ### PHP
