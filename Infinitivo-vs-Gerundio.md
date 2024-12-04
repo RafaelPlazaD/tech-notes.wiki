@@ -1,7 +1,0 @@
-# Infinitivo.
-
-
-
-
-
-# Gerundio
